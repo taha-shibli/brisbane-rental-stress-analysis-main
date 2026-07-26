@@ -1,7 +1,5 @@
 # 🏘️ Greater Brisbane Rental Stress Analysis (2023–2026)
 
-**Live dashboard:** *(Power BI Service link — add before publishing)*
-
 ---
 
 ## 📌 The Story Behind This Project
@@ -32,7 +30,7 @@ The aim is not just to add another chart to the internet. It is to produce somet
 
 > **Rent in Brisbane's inner suburbs is growing faster than incomes can keep up with — and households in some of the city's most connected, desirable areas are already well past the point of financial stress.**
 
-Across the 12 postcodes tracked in this analysis, the **overall average rental stress sits at 35.11%** — already above the 30% threshold. Postcode 4101, covering South Brisbane, West End, and Highgate Hill, sits at approximately **37%** — meaning the typical household in that area is handing over more than a third of their weekly income before they have paid for a single grocery item. Postcode 4006 (Fortitude Valley, Newstead, Bowen Hills) is at **34%**. Even postcode 4067 — the St Lucia and University of Queensland corridor, long considered relatively accessible — is at **31%**.
+Across the 12 postcodes tracked in this analysis, the **overall average rental stress sits at 28.60%**. Postcode 4000, covering Brisbane City, Spring Hill, Petrie Terrace, sits at **37.06%** — meaning the typical household in that area is handing over more than a third of their weekly income before they have paid for a single grocery item. Postcode 4101 follows it at **35.11%**, Postcode 4006 (Fortitude Valley, Newstead, Bowen Hills) is at **34%**. Even postcode 4067 — the St Lucia and University of Queensland corridor, long considered relatively accessible — is at **31%**. 
 
 The growth tracking chart in the dashboard makes the structural problem clear: rental stress has been rising steadily since mid-2023, while income growth has followed a slower, flatter path. The two lines are diverging. That divergence is the story.
 
@@ -44,8 +42,8 @@ The growth tracking chart in the dashboard makes the structural problem clear: r
 
 | Postcode | Prominent Suburbs | Rental Stress | Category |
 |----------|-------------------|--------------|----------|
-| 4101 | South Brisbane, West End, Highgate Hill | ~37% | 🔴 High |
 | 4000 | Brisbane City, Spring Hill, Petrie Terrace | ~37% | 🔴 High |
+| 4101 | South Brisbane, West End, Highgate Hill | ~35% | 🔴 High |
 | 4006 | Fortitude Valley, Bowen Hills, Newstead, Herston | ~34% | 🔴 High |
 | 4067 | St Lucia, Ironside, University of Queensland | ~31% | 🔴 High |
 | 4005 | New Farm, Teneriffe | ~28% | 🟡 Moderate |
@@ -58,13 +56,13 @@ The growth tracking chart in the dashboard makes the structural problem clear: r
 | 4178 | Wynnum, Port of Brisbane | ~21% | 🟡 Moderate |
 
 **Dashboard summary (2023–2026 average across all postcodes):**
-- Average Rental Stress: **35.11%**
-- Average Weekly Rent: **$773.08**
-- Average Weekly Income: **$2,200.28**
+- Average Rental Stress: **28.60%**
+- Average Weekly Rent: **$631.45**
+- Average Weekly Income: **$2,221.45**
 
 ### What These Numbers Mean in Real Life
 
-A household in West End earning the postcode median of roughly $2,200 per week and renting a standard 2-bedroom flat is spending upwards of $810 on rent alone. That leaves approximately $1,390 for everything else — utilities, groceries, transport, childcare, health costs. That is not comfortable. That is pressure.
+A household in Brisbane City earning the postcode median of roughly ~$2,075 per week and renting a standard 2-bedroom flat is spending upwards of ~$770 on rent alone. That leaves approximately $1,305 for everything else — utilities, groceries, transport, childcare, health costs. That is not comfortable. That is pressure.
 
 The growth tracking chart in the dashboard brings this to life: from July 2023 through to January 2026, rental stress growth has consistently outpaced income growth. The two trend lines are moving in the same direction, but at different speeds — and the gap is widening, not narrowing.
 
